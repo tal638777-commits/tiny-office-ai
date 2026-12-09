@@ -1,0 +1,1 @@
+# Integrations View Component
