@@ -1,0 +1,3 @@
+# Tiny Office AI
+
+Multi-Agent AI Virtual Office with FastAPI Backend, React/Vite Frontend, Supabase Database, and Arabic RTL Interface.
